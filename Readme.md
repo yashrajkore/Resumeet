@@ -3,7 +3,7 @@
 [![Python Version](https://img.shields.io/badge/python-3%2B-blue.svg)](https://www.python.org/)
 [![Flask Framework](https://img.shields.io/badge/framework-Flask_3.1.3-purple.svg)](https://flask.palletsprojects.com/)
 [![AI Integration](https://img.shields.io/badge/AI-Google_Gemini-pink.svg)](https://ai.google.dev/)
-[![Database](https://img.shields.io/badge/parsing-PyPDF2-lightgrey.svg)]
+![PDF-parsing](https://img.shields.io/badge/parsing-PyPDF2-lightgrey.svg)
 
 Resumeet AI is a sophisticated recruitment intelligence tool that bridges the gap between candidate profiles and job requirements. By leveraging Large Language Models (LLMs), it deconstructs complex resumes into actionable data points, providing recruiters and job seekers with a definitive "Match Score" and strategic improvement roadmap.
 
