@@ -1,6 +1,9 @@
 #  📄 Resumeet AI : Resume Analyzer 
 
-Precision Resume Analysis Powered by Gemini 2.5 Flash
+[![Python Version](https://img.shields.io/badge/python-3%2B-blue.svg)](https://www.python.org/)
+[![Flask Framework](https://img.shields.io/badge/framework-Flask_3.1.3-purple.svg)](https://flask.palletsprojects.com/)
+[![AI Integration](https://img.shields.io/badge/AI-Google_Gemini-pink.svg)](https://ai.google.dev/)
+[![Database](https://img.shields.io/badge/parsing-PyPDF2-lightgrey.svg)]
 
 Resumeet AI is a sophisticated recruitment intelligence tool that bridges the gap between candidate profiles and job requirements. By leveraging Large Language Models (LLMs), it deconstructs complex resumes into actionable data points, providing recruiters and job seekers with a definitive "Match Score" and strategic improvement roadmap.
 
@@ -30,7 +33,7 @@ High-Fidelity PDF Parsing: Utilizes optimized extraction logic to handle complex
 
 ## 🛠️ The Tech Stack
 
-- Brain	: Google Gemini 2.5 Flash (LLM)
+- Brain	: Google Gemini Flash Latest (LLM)
 - Backend :	Python / Flask
 - Intelligence SDK : Google GenAI (Modern Client-First Architecture)
 - Document Engine : PyPDF2
@@ -40,21 +43,41 @@ High-Fidelity PDF Parsing: Utilizes optimized extraction logic to handle complex
 
 ## ⚙️ Installation & Setup
 
-- Clone the repository:
+### 1. Clone the repository
 ```
 git clone https://github.com/yashrajkore/Resumeet.git
-cd Resumeet
 ```
 
-- Initialize environment:
+### 2. Establish Virtual Environment
+
+- Generate the virtual environment
+```
+python -m venv venv
+```
+
+- Activate:
+```
+.\venv\Scripts\Activate.ps1
+```
+
+### 3. Install Dependencies
+
 ```
 pip install -r requirements.txt
 ```
 
-- Launch the Engine:
+### 4. Create environment variable (.env file) and paste
+
+```
+GEMINI_API_KEY=your_gemini_api_key
+FLASK_SECRET_KEY=your_flask_hex_seal_string
+```
+
+### 5. Launch the app
 ```
 python app.py
 ```
+
 ---
 
 ## 🗺️ Future Vision
