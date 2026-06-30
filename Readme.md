@@ -1,7 +1,5 @@
 #  📄 Resumeet AI : Resume Analyzer 
 
-(https://img.shields.io/badge/Watch%20Live%20Now-8A2BE2)(https://resumeet-ai.Onrender.com/)
-
 [![Python Version](https://img.shields.io/badge/python-3%2B-blue.svg)](https://www.python.org/)
 [![Flask Framework](https://img.shields.io/badge/framework-Flask_3.1.3-purple.svg)](https://flask.palletsprojects.com/)
 [![AI Integration](https://img.shields.io/badge/AI-Google_Gemini-pink.svg)](https://ai.google.dev/)
